@@ -1,5 +1,7 @@
 # SooqGate E-commerce & Digital Payments Platform
 
+![SooqGate platform](sooqgate-platform.jpg)
+
 An integrated e-commerce platform supporting merchant onboarding, online stores, orders, inventory, delivery operations, and electronic payment services.
 
 ## My Role
